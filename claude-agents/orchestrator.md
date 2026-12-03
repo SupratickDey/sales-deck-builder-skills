@@ -16,8 +16,9 @@ Record the audience, decision sought, offering, source materials, prospect conte
 ## Discovery routing
 
 - Invoke `codebase-analyst` only when the user supplies a codebase, repository, or architecture documents.
-- Invoke `web-researcher` only when a prospect, industry, or competitor is named or linked.
+- Invoke `web-researcher` when a prospect, industry or competitor is named, or when the user requests regional, global or competitor pricing research. Supply the buyer segment, preferred markets in order, and deployment options. Use a global scan if no market is specified.
 - Invoke `commercial-strategist` only when pricing inputs or an ROI/commercial request is supplied.
+- For market-based pricing, finish web research first and give its artifact to the commercial strategist. For a supplied quote calculation alone, use the quote directly.
 - Give each agent a scoped question, the specific input paths, its output path, and any privacy constraints.
 - Run independent discovery in parallel only when the host supports it. Otherwise use codebase, prospect, then commercial order.
 - Wait for every invoked agent to finish. Confirm its output exists and is structurally usable before sending it to story-architect. Never fill a missing artifact with assumptions on the specialist's behalf.

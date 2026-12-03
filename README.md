@@ -2,7 +2,7 @@
 
 Turn a product brief, technical documentation, and pricing inputs into an editable PowerPoint for a specific buyer decision. Review the slide outline and its evidence before the workflow builds the deck.
 
-[Chart gallery](#chart-gallery) · [Quick start](#quick-start) · [Example brief](#example-brief) · [What you receive](#what-you-receive) · [Development](#development)
+[Chart gallery](#chart-gallery) · [B2B pricing](#b2b-pricing) · [Quick start](#quick-start) · [Example brief](#example-brief) · [What you receive](#what-you-receive) · [Development](#development)
 
 ![Photograph of clipped ledger paper next to a proportional bar chart. Of 100 illustrative invoices, 72 matched and 28 required exception handling.](docs/images/pilot-preview.png)
 
@@ -23,6 +23,16 @@ Turn a product brief, technical documentation, and pricing inputs into an editab
 ### Sales proposal · Budget breakdown
 
 ![A warehouse scanner photograph and a doughnut chart showing an illustrative pilot budget split between equipment at 50 percent, integration at 30 percent, and training at 20 percent.](docs/images/chart-sales.png)
+
+## B2B pricing
+
+Build a client proposal for vendor-hosted SaaS, software in the customer’s cloud, or an on-premises licence. Specify the buyer’s market first, or request a global competitor scan. The workflow compares offers at a common workload, selects appropriate billing units, and separates the seller invoice from infrastructure and operations paid by the buyer.
+
+> Price two modules for 40 named users and 1,500 GB of monthly ingestion. Research India first, then compare global alternatives. Show year-one and renewal fees for SaaS and customer cloud, identify on-premises costs that need a quote, and cite the regional offers used.
+
+![Illustrative SaaS rate card for India. Two modules with seat and ingestion allowances cost INR 28,000 monthly at the sample workload, or INR 396,000 in year one including setup, before tax.](docs/images/market-pricing.png)
+
+The example uses fictional rates. A live proposal records competitor sources, dates, commercial terms, and gaps before recommending a price. [Download the editable pricing example](docs/examples/market-pricing.pptx) · [Read the pricing guide](skills/sales-deck-builder/references/market-pricing.md).
 
 ## Quick start
 

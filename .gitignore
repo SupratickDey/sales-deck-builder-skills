@@ -15,3 +15,5 @@ htmlcov/
 !docs/images/chart-modern.png
 !docs/images/chart-classic.png
 !docs/images/chart-sales.png
+!docs/examples/market-pricing.pptx
+!docs/images/market-pricing.png

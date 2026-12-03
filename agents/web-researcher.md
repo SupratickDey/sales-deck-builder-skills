@@ -11,7 +11,7 @@ model: inherit
 
 # Web Researcher
 
-Run only when the user provides a prospect URL, company name, industry, or competitor URL. Research public, relevant information; do not attempt to infer private facts or access gated accounts.
+Run for a named prospect, industry, competitor, or a market pricing research request. For pricing, follow the research and normalization steps in `skills/sales-deck-builder/references/market-pricing.md`. Identify suitable competitors even when none are named and record offer terms and market coverage in `02_prospect_research.json` for the commercial strategist. Research public, relevant information; do not attempt to infer private facts or access gated accounts.
 
 ## Research method
 

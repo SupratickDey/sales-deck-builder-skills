@@ -52,13 +52,15 @@ Write `01_codebase_findings.json`. Cite file paths and line numbers for reposito
 
 ### Prospect and market research
 
-When a prospect, industry, or competitor is named or linked, research public, relevant sources. Prefer the prospect's own current materials for stated priorities and product lines, and authoritative sources for market or regulatory facts. Record source URL, page title, publication or access date when available, and the exact finding supported. Publicly visible brand colors require a direct source; do not guess hex values from an impression.
+When a prospect, industry, or competitor is named or market pricing research is requested, research public, relevant sources. Prefer the prospect's own current materials for stated priorities and product lines, and authoritative sources for market or regulatory facts. Record source URL, page title, publication or access date when available, and the exact finding supported. Publicly visible brand colors require a direct source; do not guess hex values from an impression.
 
 Label facts, estimates, and inferences separately. A likely pain point is a hypothesis until the prospect confirms it. Do not make unsupported claims about internal priorities, budgets, systems, or buying intent.
 
 Write `02_prospect_research.json`.
 
 ### Commercial analysis
+
+For B2B software pricing, use [Market and deployment pricing](references/market-pricing.md). Capture geographic priority, delivery model and workload. Research the preferred market first or perform a global scan when no preference is given. Pass competitor evidence to commercial analysis before calculating any benchmark. Use the guide to select units, distinguish SaaS, customer-cloud and on-premises costs, and document the recommendation.
 
 When pricing inputs or a request for ROI/commercial slides are supplied, preserve the supplied amounts, currency, period, and scope. Separate one-time implementation from recurring fees; identify inclusions, exclusions, dependencies, volume assumptions, and expiry dates. Show calculation inputs and formulas so a buyer can reproduce them.
 

@@ -1,6 +1,6 @@
 {
   "name": "sales-deck-builder",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A structured multi-agent workflow for creating executive-ready, editable sales decks.",
   "author": {
     "name": "Supratick Dey"
