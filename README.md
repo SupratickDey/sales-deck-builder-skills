@@ -2,11 +2,27 @@
 
 Turn a product brief, technical documentation, and pricing inputs into an editable PowerPoint for a specific buyer decision. Review the slide outline and its evidence before the workflow builds the deck.
 
-[Quick start](#quick-start) · [Example brief](#example-brief) · [What you receive](#what-you-receive) · [Development](#development)
+[Chart gallery](#chart-gallery) · [Quick start](#quick-start) · [Example brief](#example-brief) · [What you receive](#what-you-receive) · [Development](#development)
 
 ![Photograph of clipped ledger paper next to a proportional bar chart. Of 100 illustrative invoices, 72 matched and 28 required exception handling.](docs/images/pilot-preview.png)
 
 *An original illustrative photograph sets the scene. The stacked bar shows the share of invoices in each review path. Edit the chart data or replace the photo in PowerPoint.* [Download the editable slide](docs/examples/invoice-review.pptx).
+
+## Chart gallery
+
+[Download all three slides as an editable PowerPoint](docs/examples/chart-gallery.pptx). Each chart has its own data sheet. The pictures are replaceable, and the sample data is illustrative.
+
+### Modern technical brief · Line graph
+
+![A mint line on charcoal shows beam drift dropping from 19 to 3 micrometres and then staying level. A photograph of an illuminated prism sits beside the graph.](docs/images/chart-modern.png)
+
+### Classic executive report · Column chart
+
+![A harbour engraving above a column chart comparing annual cargo volumes of 84, 61, and 46 thousand tonnes across three fictional terminals.](docs/images/chart-classic.png)
+
+### Sales proposal · Budget breakdown
+
+![A warehouse scanner photograph and a doughnut chart showing an illustrative pilot budget split between equipment at 50 percent, integration at 30 percent, and training at 20 percent.](docs/images/chart-sales.png)
 
 ## Quick start
 

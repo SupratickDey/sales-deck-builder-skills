@@ -11,3 +11,7 @@ htmlcov/
 
 !docs/images/pilot-preview.png
 !docs/examples/invoice-review.pptx
+!docs/examples/chart-gallery.pptx
+!docs/images/chart-modern.png
+!docs/images/chart-classic.png
+!docs/images/chart-sales.png

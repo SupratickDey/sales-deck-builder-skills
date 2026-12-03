@@ -32,6 +32,16 @@ Choose a subject the audience would recognize in its own work. A detail such as 
 
 For a photographic cover, look for quiet negative space beside the subject. If the image has mixed light and dark detail behind the title, place the title on a solid field or move it outside the photo. For tables and dense charts, use a plain background. Embed the picture at sufficient resolution for its displayed size and describe its purpose in the alt text.
 
+## Match the chart to the question
+
+| Buyer question | Chart and safeguards | Example art direction |
+| --- | --- | --- |
+| When does a reading stabilize? | Use a line graph for ordered observations. Label time intervals and measurement units. Show gaps where readings are missing. | **Modern technical brief.** Pair a dark canvas and one luminous series with a close photograph of the instrument. Keep grid lines visible and subdued. |
+| Which site handles more volume? | Use columns for comparable categories. Start the value axis at zero and use the same reporting period for every site. Label the values when exact differences matter. | **Classic executive report.** Use an ivory field, restrained ink colors and a shallow engraving or documentary image above the analysis. |
+| How will the pilot budget be spent? | Use a doughnut for a few nonnegative parts of one known total. State currency, total and category amounts beside the chart. Switch to bars when many categories or small differences make the shares hard to read. | **Sales proposal.** Pair a photograph of the proposed work with a single investment figure and a specific decision. Distinguish an illustrative budget from a quote. |
+
+Choose a consistent visual style across a client deck. The analytical question determines the chart type on each slide. Store the values in a native PowerPoint chart and verify any separate labels against its workbook after edits.
+
 ## Spacing and shapes
 - Base increments: 0.08 in fine, 0.16 in compact, 0.24 in standard, 0.4 in section spacing.
 - Use simple rectangles, rounded rectangles, straight connectors, and restrained chevrons.
