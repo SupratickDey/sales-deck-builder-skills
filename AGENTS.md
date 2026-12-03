@@ -17,8 +17,8 @@ Create an 8 to 15 slide executive sales presentation from user-provided evidence
 Use only `.deck-workspace/<project-slug>/` for project-specific exchanged files. Preserve input sources. Each finding must distinguish verified fact, estimate, and inference, and include a source or state that no source was supplied. Apply the user's anonymization rules to all generated artifacts.
 
 ## Non-negotiable deck rules
-- 16:9 widescreen canvas, 13.333 by 7.5 inches, with at least 0.5 inch outer margins.
-- Native PowerPoint shapes, text, tables, and chart objects only. Do not render a whole slide or diagram as an image.
+- 16:9 widescreen canvas, 13.333 by 7.5 inches, with at least 0.5 inch margins for foreground content. Background fills and photos may extend to the edge.
+- Use native PowerPoint objects for text and information graphics. Embed photographs as separate pictures and record their origin. Do not render a whole slide or diagram as an image.
 - Use Arial, Calibri, or Helvetica. Titles 24 to 28 pt, body text at least 12 pt, KPI callouts 32 to 44 pt.
 - Keep content slides to 35 to 50 words excluding table and diagram labels; preserve at least 25 percent whitespace.
 - Use action titles, a clean executive tone, no emojis, no fluff, and no unsupported claims.

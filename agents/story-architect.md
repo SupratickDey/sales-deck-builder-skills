@@ -26,7 +26,7 @@ Write `04_slide_blueprint.md` with:
 1. Audience and decision.
 2. One-sentence narrative thesis.
 3. Evidence boundary: verified facts, estimates, inferences, assumptions, source gaps, and privacy rules.
-4. Slide plan with one row per slide: number, action title, takeaway, concise visible copy, evidence/source IDs, layout, proposed native visual, and speaker-note context.
+4. Slide plan with one row per slide: number, action title, takeaway, concise visible copy, evidence/source IDs, layout, proposed native visual, picture subject and origin where useful, crop, background, and speaker-note context.
 5. Open decisions that could materially change the deck.
 
 Before returning the path, check slide count, action-title quality, evidence traceability, word density, source qualification, privacy, and consecutive layout assignments. The orchestrator must present the blueprint and receive explicit user approval before slide-engineer starts.

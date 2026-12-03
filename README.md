@@ -4,9 +4,9 @@ Turn a product brief, technical documentation, and pricing inputs into an editab
 
 [Quick start](#quick-start) · [Example brief](#example-brief) · [What you receive](#what-you-receive) · [Development](#development)
 
-![Invoice review pilot infographic. Of 100 illustrative invoices, a wide teal flow shows 72 matched and a narrower amber flow shows 28 exceptions.](docs/images/pilot-preview.png)
+![Photograph of clipped ledger paper next to a proportional bar chart. Of 100 illustrative invoices, 72 matched and 28 required exception handling.](docs/images/pilot-preview.png)
 
-*An example of a flow diagram built with native PowerPoint shapes. Ribbon width encodes invoice volume. The figures are illustrative.* [Download the editable slide](docs/examples/invoice-review.pptx).
+*An original illustrative photograph sets the scene. The stacked bar shows the share of invoices in each review path. Edit the chart data or replace the photo in PowerPoint.* [Download the editable slide](docs/examples/invoice-review.pptx).
 
 ## Quick start
 

@@ -100,7 +100,7 @@ Write `04_slide_blueprint.md` with these sections, in order:
 1. **Audience and decision:** audience roles, decision sought, and meeting context.
 2. **Narrative thesis:** one sentence describing the argument of the deck.
 3. **Evidence boundary:** key verified facts, estimates, inferences, assumptions, source gaps, and privacy rules.
-4. **Slide plan:** one row per slide with slide number, action title, audience takeaway, concise on-slide copy, evidence/source IDs, assigned layout, proposed native visual, and speaker-note context.
+4. **Slide plan:** one row per slide with slide number, action title, audience takeaway, concise on-slide copy, evidence/source IDs, assigned layout, proposed native visual, background treatment, and speaker-note context. For a picture, record the subject, its role, source or generation brief, intended crop, and text placement.
 5. **Open decisions:** unresolved items that could materially change the deck.
 
 Keep content slides to 35 to 50 words, excluding labels inside tables and diagrams. Count the action title and visible prose in the total. Keep speaker notes and sources out of the on-slide word count, but do not use notes to disguise missing visible evidence. Cite external research on the slide or in a readable source footer; keep detailed source URLs and qualifiers in speaker notes or a source appendix when necessary.
@@ -114,14 +114,16 @@ After approval, create `build_deck.py` and `05_deck_draft.pptx` in the project w
 ### Canvas and typography
 
 - Set the canvas to 13.333 by 7.5 inches, widescreen 16:9.
-- Keep all objects at least 0.5 inch from each outer edge.
+- Keep text, data, and other foreground content at least 0.5 inch from each edge. Background fills and photographs may bleed to the slide edge.
 - Use Arial, Calibri, or Helvetica only. Do not embed fonts.
 - Slide titles: 24 to 28 pt. Body: 12 pt minimum. KPI callouts: 32 to 44 pt.
 - Shorten text or change the layout when content does not fit. Never shrink type below the minimum to force a fit.
 
 ### Editable elements and density
 
-Build diagrams, KPI cards, timelines, chevrons, tables, and charts as native PowerPoint shapes, tables, and chart objects. Do not flatten a slide, diagram, table, or chart into an image. Use photographs or logos only when required by the approved blueprint and supplied as assets; treat those specific assets as static media and keep every surrounding element editable. Avoid SmartArt, 3D effects, custom embedded fonts, and complex effects that do not transfer reliably to Google Slides.
+Build diagrams, KPI cards, timelines, chevrons, tables, and charts as native PowerPoint shapes, tables, and chart objects. Do not flatten a slide, diagram, table, or chart into an image. Plan imagery as part of the story. On the opening or context slide, choose a recognizable object, product view, or scene that helps the buyer understand the work. For a slide about invoice exceptions, show the paperwork beside a native graphic that explains how cases are handled. On evidence-heavy slides, reserve a quiet field for the chart and its labels. Carry one color from the photograph into the surrounding deck.
+
+Use approved customer photography, assets licensed for the intended distribution, or an original illustrative image when the host supports generation. Record the asset origin and any credit in the slide notes. For a customer site, named person, or product screenshot presented as evidence, use verified material. When an image cannot be sourced, choose a native diagram and record the substitution in the blueprint. Place each photo as a separate embedded picture. Keep slide copy, labels, and data editable. Avoid SmartArt, 3D effects, custom embedded fonts, and complex effects that do not transfer reliably to Google Slides.
 
 Choose the visual according to the relationship the buyer needs to understand. Use labeled nodes and connectors for a process, a shared scale for a comparison, and proportional segments for a measured split. Write the relationship and its source in the blueprint. A row of text cards alone does not communicate flow or magnitude. When quantities are unknown, show the process without assigning widths or values.
 

@@ -10,7 +10,7 @@
 - [ ] Anonymization rules are applied to slide content, notes, filenames, and workspace artifacts.
 
 ## Compatibility and construction
-- [ ] Canvas is 13.333 x 7.5 inches and all content respects 0.5 inch minimum outer margins.
+- [ ] Canvas is 13.333 x 7.5 inches and foreground content respects 0.5 inch minimum outer margins. Only photos and background fills may bleed to the edge.
 - [ ] Diagrams, cards, timelines, tables, and charts are native editable PowerPoint elements.
 - [ ] No slide or diagram is flattened to an image; no SmartArt, 3D effects, or embedded fonts.
 - [ ] Fonts are Arial, Calibri, or Helvetica.
@@ -21,6 +21,7 @@
 - [ ] Every slide is rendered and reviewed at presentation size.
 - [ ] No clipped text, overflow, unintended overlap, hidden content, or off-canvas objects.
 - [ ] Alignment, spacing, margins, typography, and repeated components are consistent.
+- [ ] Each planned photograph is embedded and replaceable. Check its crop, proportions, focal point, credit, and alt text. At thumbnail size, check that the subject and main takeaway are distinct. At full size, inspect the picture for pixelation, accidental identifiers, or misleading detail.
 - [ ] Text/background contrast is adequate; meaning does not rely on color alone.
 - [ ] Content slides stay within 35 to 50 words excluding tables and diagrams.
 - [ ] At least 25 percent whitespace remains; no slide feels crowded.

@@ -1,12 +1,16 @@
 # Reusable 16:9 Layout Patterns
 
-Coordinates are inches from the top-left of a 13.333 by 7.5 inch canvas. The shared safe content area is x=0.65, y=0.55, width=12.03, height=6.40. Coordinates below are content placements; keep every element inside x=0.5..12.833 and y=0.5..7.0. Reserve the title band y=0.55..1.25 unless a pattern says otherwise. Use a consistent footer/source line at y=6.72..6.95. These are templates, not permission to overcrowd.
+Coordinates are inches from the top-left of a 13.333 by 7.5 inch canvas. The shared safe content area is x=0.65, y=0.55, width=12.03, height=6.40. Coordinates below are content placements; keep foreground content inside x=0.5..12.833 and y=0.5..7.0. Reserve the title band y=0.55..1.25 unless a pattern says otherwise. Use a consistent footer/source line at y=6.72..6.95. These are templates, not permission to overcrowd.
 
 ## 1. Executive takeaway + evidence
 - Action title: x=0.65, y=0.55, w=12.03, h=0.65.
 - Lead takeaway: x=0.75, y=1.65, w=5.1, h=1.75.
 - Evidence stack: x=6.55, y=1.55, w=5.8, h=3.8; three rows, each h=1.05 with 0.22 gaps.
 - Source and caveat: x=0.75, y=5.85, w=11.8, h=0.45.
+
+### Photographic variant for a workflow or pilot proposal
+
+Give a portrait photograph the left 5.05 inches, from top to bottom. Place the subject near the middle of that crop. Begin the text field at x=5.65. Reserve y=1.1..2.6 for a two-line takeaway and y=3.2..5.9 for a chart with directly labeled values. Use an opaque background in the text field. At presentation size both the subject and the numbers should be recognizable at a glance.
 
 ## 2. Three priority cards
 - Title: shared title band.

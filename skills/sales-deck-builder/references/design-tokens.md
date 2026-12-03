@@ -26,6 +26,12 @@ Start with one restrained palette and maintain contrast. Example neutral palette
 
 Use brand colors only when supplied or reliably sourced. Keep text contrast at least 4.5:1 for normal text and 3:1 for large text. Do not use color alone to encode meaning.
 
+## Pictures and backgrounds
+
+Choose a subject the audience would recognize in its own work. A detail such as a creased ledger, a loading bay, or a physical instrument can establish context without a stock meeting photo. For a split composition, crop the photo to fill its panel while preserving proportions. Keep the focal point in frame and use the color of the material or environment to choose a background and accent.
+
+For a photographic cover, look for quiet negative space beside the subject. If the image has mixed light and dark detail behind the title, place the title on a solid field or move it outside the photo. For tables and dense charts, use a plain background. Embed the picture at sufficient resolution for its displayed size and describe its purpose in the alt text.
+
 ## Spacing and shapes
 - Base increments: 0.08 in fine, 0.16 in compact, 0.24 in standard, 0.4 in section spacing.
 - Use simple rectangles, rounded rectangles, straight connectors, and restrained chevrons.
