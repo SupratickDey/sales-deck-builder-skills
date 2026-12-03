@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.deck-workspace/
+*.pdf
+*.pptx
+*.png
+
+!docs/images/pilot-preview.png
+!docs/examples/invoice-review.pptx

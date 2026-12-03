@@ -1,0 +1,19 @@
+{
+  "name": "sales-deck-builder",
+  "version": "1.0.0",
+  "description": "A structured multi-agent workflow for creating executive-ready, editable sales decks.",
+  "author": {
+    "name": "Supratick Dey"
+  },
+  "skills": ["./skills/sales-deck-builder"],
+  "agents": [
+    "./claude-agents/orchestrator.md",
+    "./claude-agents/codebase-analyst.md",
+    "./claude-agents/web-researcher.md",
+    "./claude-agents/commercial-strategist.md",
+    "./claude-agents/story-architect.md",
+    "./claude-agents/slide-engineer.md",
+    "./claude-agents/visual-qa.md"
+  ],
+  "commands": ["./commands/"]
+}

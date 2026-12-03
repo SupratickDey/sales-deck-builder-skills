@@ -1,0 +1,90 @@
+# Sales Deck Builder
+
+Turn a product brief, technical documentation, and pricing inputs into an editable PowerPoint for a specific buyer decision. Review the slide outline and its evidence before the workflow builds the deck.
+
+[Quick start](#quick-start) · [Example brief](#example-brief) · [What you receive](#what-you-receive) · [Development](#development)
+
+![Invoice review pilot infographic. Of 100 illustrative invoices, a wide teal flow shows 72 matched and a narrower amber flow shows 28 exceptions.](docs/images/pilot-preview.png)
+
+*An example of a flow diagram built with native PowerPoint shapes. Ribbon width encodes invoice volume. The figures are illustrative.* [Download the editable slide](docs/examples/invoice-review.pptx).
+
+## Quick start
+
+Clone the repository so the build and rendering tools are available in your workspace. Use Python 3.11 or later. For visual review, install LibreOffice and Poppler and make sure `soffice` and `pdftoppm` are on your path.
+
+```sh
+git clone https://github.com/SupratickDey/sales-deck-builder-skills.git
+cd sales-deck-builder-skills
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Start your preferred client from this checkout with the environment active.
+
+| Client | Install | Start a deck |
+| --- | --- | --- |
+| Claude Code | Run the two plugin commands below in a session | `/sales-deck-builder:build-deck` |
+| Gemini CLI | Run the extension command below in a terminal, then restart the client | `/build-deck` |
+| Other clients with skill discovery | Use the workspace instructions or link the skill below | Ask to use `sales-deck-builder` |
+
+**Claude Code**
+
+```text
+/plugin marketplace add SupratickDey/sales-deck-builder-skills
+/plugin install sales-deck-builder@sales-deck-builder
+```
+
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/SupratickDey/sales-deck-builder-skills
+```
+
+**Workspace or user skill**
+
+Clients that read [AGENTS.md](AGENTS.md) can use the workflow directly from this checkout. To enable discovery for the current user, link the skill from the repository root, then start a new session. Keep the checkout available for its Python helpers and rendering script.
+
+```sh
+mkdir -p ~/.agents/skills
+ln -s "$PWD/skills/sales-deck-builder" ~/.agents/skills/
+```
+
+For Claude Projects or Gemini Gems, upload the [workflow](skills/sales-deck-builder/SKILL.md), relevant [agent roles](agents/), and [design references](skills/sales-deck-builder/references/) as project knowledge. Use the web session to develop the blueprint and the local checkout to generate and render the presentation.
+
+## Example brief
+
+> Prepare an eight-slide proposal for our finance operations director. The decision is whether to pilot invoice review in one queue. Use the attached process map and product brief. We have no measured savings yet. Show how we would measure review time and rework during the pilot. Keep supplier names anonymous.
+
+The first review gives you slide titles, proposed visuals, and sources. Correct the argument or approve the blueprint. When pricing or performance evidence is missing, the workflow records the gap and can propose a measurement plan.
+
+## What you receive
+
+Project files stay together in `.deck-workspace/<project-slug>/`.
+
+| Artifact | What to review or reuse |
+| --- | --- |
+| Intake and discovery notes | Audience, decision, and findings from the supplied technical, prospect, or commercial sources |
+| `04_slide_blueprint.md` and `04_approval.json` | The argument slide by slide and the record of the version you approved |
+| `05_deck_draft.pptx` and `build_deck.py` | A widescreen deck with editable text, diagrams, tables, and charts, plus its rebuild script |
+| `06_qa_report.json` | Slide-level findings, fixes, and any remaining defects or compatibility limits |
+
+Visual review covers each rendered page. The workflow allows up to three build and review rounds. The QA report records which presentation applications were actually checked.
+
+## Development
+
+Activate the virtual environment, then install development dependencies and run the repository checks.
+
+```sh
+make install
+make check
+claude plugin validate .
+```
+
+Edit specialist prompts in [agents/](agents/), then run `python scripts/sync_claude_agents.py` to refresh the Claude versions. To validate a particular deck visually, run the renderer and inspect the exported pages.
+
+```sh
+bash scripts/render_qa.sh path/to/deck.pptx path/to/rendered-slides
+```
+
+[Workflow rules](skills/sales-deck-builder/SKILL.md) · [Slide layouts](skills/sales-deck-builder/references/layout-patterns.md) · [Design tokens](skills/sales-deck-builder/references/design-tokens.md) · [QA checklist](skills/sales-deck-builder/references/qa-checklist.md)

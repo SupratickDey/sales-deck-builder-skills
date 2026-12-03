@@ -1,0 +1,18 @@
+{
+  "name": "sales-deck-builder",
+  "owner": {
+    "name": "Supratick Dey"
+  },
+  "metadata": {
+    "description": "Executive sales deck builder plugin",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sales-deck-builder",
+      "source": ".",
+      "description": "Create consultative, editable PowerPoint sales decks.",
+      "version": "1.0.0"
+    }
+  ]
+}

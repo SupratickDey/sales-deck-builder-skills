@@ -1,0 +1,44 @@
+# Design Tokens and Compatibility
+
+## Canvas and safe area
+- Widescreen 16:9: 13.333 x 7.5 in.
+- Outer margins: minimum 0.5 in; preferred content bounds x=0.65..12.68 and y=0.55..6.95.
+- Use a consistent footer baseline. Keep at least 25 percent of each slide visually open.
+
+## Type
+- Fonts: Arial, Calibri, or Helvetica only. Do not embed fonts.
+- Slide titles: 24 to 28 pt, preferably one line and no smaller than 24 pt.
+- Body: 12 pt minimum. Labels and sources: 12 pt minimum where feasible; shorten text rather than shrink it.
+- KPI callouts: 32 to 44 pt.
+- Use regular and bold weights only. Keep hierarchy to title, section/metric, body, and source.
+
+## Color
+Start with one restrained palette and maintain contrast. Example neutral palette:
+- Ink: `#17212B`
+- Slate: `#536273`
+- Canvas: `#FFFFFF`
+- Panel: `#F2F5F7`
+- Border: `#D7DEE5`
+- Accent blue: `#1769AA`
+- Accent teal: `#0D7A75`
+- Warning: `#A85D00`
+- Risk: `#A83232`
+
+Use brand colors only when supplied or reliably sourced. Keep text contrast at least 4.5:1 for normal text and 3:1 for large text. Do not use color alone to encode meaning.
+
+## Spacing and shapes
+- Base increments: 0.08 in fine, 0.16 in compact, 0.24 in standard, 0.4 in section spacing.
+- Use simple rectangles, rounded rectangles, straight connectors, and restrained chevrons.
+- Maintain 0.15 in minimum internal padding for small badges and 0.25 to 0.35 in for cards.
+- Use consistent line weights, corner radii, and alignment. Avoid decorative shadows and 3D effects.
+
+## PowerPoint and Google Slides guardrails
+- Use native text boxes, vector shapes, tables, and native chart objects. Do not flatten slides or diagrams into static images.
+- Avoid PowerPoint SmartArt, 3D effects, custom embedded fonts, unsupported SVG, and complex transparency stacks.
+- Prefer simple geometry and standard chart types. Recheck imported slides in Google Slides because rendering can vary across applications.
+- Set the slide size explicitly to 13.333 x 7.5 inches. Keep text in safe bounds and use explicit font sizes.
+
+## Density and tone
+- Maximum 35 to 50 words per content slide, excluding table and diagram labels.
+- Preserve at least 25 to 30 percent whitespace.
+- Use takeaway titles and concrete claims tied to evidence. Keep prose human and executive, with no emojis or marketing filler.

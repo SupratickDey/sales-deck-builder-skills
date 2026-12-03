@@ -1,0 +1,5 @@
+description = "Build an executive sales deck through discovery, blueprint approval, generation, and visual QA."
+
+prompt = """
+Use the sales-deck-builder workflow from GEMINI.md, AGENTS.md, and skills/sales-deck-builder/SKILL.md. Create a project folder under .deck-workspace/<project-slug>/. Run only applicable discovery, save structured artifacts, and draft an 8 to 15 slide blueprint with action titles and non-repeating adjacent layouts. Present the blueprint and wait for explicit user approval before building. After approval, generate a native editable PPTX, render and inspect every slide, and allow at most three build/QA iterations. Deliver the PPTX, blueprint, QA report, and evidence gaps. Follow all canvas, typography, density, anonymization, and truthfulness rules in the skill. User request: {{args}}
+"""
