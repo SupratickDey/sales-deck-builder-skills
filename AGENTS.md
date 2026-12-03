@@ -19,6 +19,7 @@ Use only `.deck-workspace/<project-slug>/` for project-specific exchanged files.
 ## Non-negotiable deck rules
 - 16:9 widescreen canvas, 13.333 by 7.5 inches, with at least 0.5 inch margins for foreground content. Background fills and photos may extend to the edge.
 - Use native PowerPoint objects for text and information graphics. Embed photographs as separate pictures and record their origin. Do not render a whole slide or diagram as an image.
+- Apply one Deck style from the approved blueprint to every slide and QA repair. Discovery agents supply source material. The story architect specifies the design, the engineer applies it, and visual QA checks the complete deck against it.
 - Use Arial, Calibri, or Helvetica. Titles 24 to 28 pt, body text at least 12 pt, KPI callouts 32 to 44 pt.
 - Keep content slides to 35 to 50 words excluding table and diagram labels; preserve at least 25 percent whitespace.
 - Use action titles, a clean executive tone, no emojis, no fluff, and no unsupported claims.

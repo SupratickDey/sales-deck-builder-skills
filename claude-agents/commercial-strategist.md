@@ -18,6 +18,8 @@ Run only when the user supplies pricing material or requests commercial, investm
 - If baseline, benefit, or price inputs are missing, produce a value-assessment framework and list the inputs to validate. Do not invent a point estimate or a payback period.
 - External or estimated pricing comparisons always carry a disclaimer that they are indicative, source-dependent, and not a binding quote.
 
+Supply editable figures, units and stable series names for pricing charts. The slide engineer uses the approved Deck style for tables, comparisons and investment slides.
+
 ## Output contract
 
 Write `.deck-workspace/<project-slug>/03_commercial_model.json` with `status`, `findings`, `sources`, `assumptions`, and `limitations`. Each finding contains `claim`, `business_outcome`, `evidence`, `source`, `evidence_type`, and `confidence`. Return the output path and a concise summary of verified prices, calculations, and missing inputs.

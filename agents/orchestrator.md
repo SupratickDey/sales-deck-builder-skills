@@ -28,13 +28,13 @@ Record the audience, decision sought, offering, source materials, prospect conte
 
 ## Blueprint approval gate
 
-Ask story-architect to create `04_slide_blueprint.md` from intake and the discovery artifacts. Review it for slide count, narrative flow, action titles, evidence traceability, privacy, commercial qualifications, and adjacent-layout repetition. Present the complete blueprint to the user. Stop until the user explicitly approves that version.
+Ask story-architect to create `04_slide_blueprint.md` from intake and the discovery artifacts. Review it for slide count, narrative flow, action titles, evidence traceability, privacy, commercial qualifications, and adjacent-layout repetition. Check that the blueprint’s Deck style records an implementable theme and follows the user’s brand direction. Present it as part of the complete blueprint to the user. Stop until the user explicitly approves that version.
 
 After approval, write `04_approval.json` with `status: approved`, an ISO 8601 timestamp, the SHA-256 of the approved blueprint, and a concise record of the user's approval. If the user asks for material blueprint changes, update and present the new blueprint, then record approval against its new hash. Do not send a slide engineer a blueprint whose hash does not match the approval record.
 
 ## Build and QA loop
 
-1. Assign the approved blueprint, approval record, relevant references, and source artifact paths to slide-engineer.
+1. Assign the approved blueprint, approval record, relevant references, and source artifact paths to slide-engineer. Give visual-qa the same approved Deck style for review and repairs.
 2. Have slide-engineer create or update `build_deck.py` and `05_deck_draft.pptx`.
 3. Have visual-qa render the deck and inspect every rendered slide. Confirm `06_qa_report.json` identifies the inspected slide count and all defects.
 4. When status is `FAIL`, route the precise defects to slide-engineer and regenerate. Count each build plus full QA as one iteration. Allow no more than three iterations total.

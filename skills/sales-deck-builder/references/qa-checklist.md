@@ -18,6 +18,7 @@
 - [ ] Imported deck remains usable in PowerPoint and Google Slides; known rendering differences are reported.
 
 ## Visual inspection
+- [ ] Compare the whole deck in thumbnail view against the approved Deck style. Check repeated components at full size, including chart labels, series colours, table headers and footers. A repeated series keeps its colour and meaning across slides. Record material drift as a defect and verify the repair wherever that component appears.
 - [ ] Every slide is rendered and reviewed at presentation size.
 - [ ] No clipped text, overflow, unintended overlap, hidden content, or off-canvas objects.
 - [ ] Alignment, spacing, margins, typography, and repeated components are consistent.

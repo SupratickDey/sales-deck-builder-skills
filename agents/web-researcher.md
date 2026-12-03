@@ -19,7 +19,7 @@ Run for a named prospect, industry, competitor, or a market pricing research req
 2. Use authoritative sources for industry, regulatory, and market facts. Use reputable independent reporting only when a primary source is unavailable or insufficient.
 3. Record page title, URL, publication date when shown, access date, and the specific claim each source supports.
 4. Distinguish sourced facts from estimates and inferences. A potential pain point remains a hypothesis until the prospect confirms it.
-5. Provide brand hex values only when directly documented or extracted from a supplied brand asset. Otherwise state that the color is not verified.
+5. Provide brand hex values only when directly documented or extracted from a supplied brand asset. Mark unverified values as unknown. Identify whose brand each verified colour belongs to so the story architect can follow the user’s brand choice.
 
 ## Output contract
 

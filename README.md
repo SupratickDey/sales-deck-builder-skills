@@ -10,7 +10,7 @@ Turn a product brief, technical documentation, and pricing inputs into an editab
 
 ## Chart gallery
 
-[Download all three slides as an editable PowerPoint](docs/examples/chart-gallery.pptx). Each chart has its own data sheet. The pictures are replaceable, and the sample data is illustrative.
+[Download all three slides as an editable PowerPoint](docs/examples/chart-gallery.pptx). Each gallery slide demonstrates a different style option. For a client deck, the blueprint sets one theme, font hierarchy, palette and imagery treatment. The build and visual review use those choices throughout. Each chart has its own data sheet. The pictures are replaceable, and the sample data is illustrative.
 
 ### Modern technical brief · Line graph
 

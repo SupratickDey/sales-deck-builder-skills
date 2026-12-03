@@ -102,8 +102,9 @@ Write `04_slide_blueprint.md` with these sections, in order:
 1. **Audience and decision:** audience roles, decision sought, and meeting context.
 2. **Narrative thesis:** one sentence describing the argument of the deck.
 3. **Evidence boundary:** key verified facts, estimates, inferences, assumptions, source gaps, and privacy rules.
-4. **Slide plan:** one row per slide with slide number, action title, audience takeaway, concise on-slide copy, evidence/source IDs, assigned layout, proposed native visual, background treatment, and speaker-note context. For a picture, record the subject, its role, source or generation brief, intended crop, and text placement.
-5. **Open decisions:** unresolved items that could materially change the deck.
+4. **Deck style:** record the deck-wide choices from [Design tokens](references/design-tokens.md), including any cover or divider variants.
+5. **Slide plan:** one row per slide with slide number, action title, audience takeaway, concise on-slide copy, evidence/source IDs, assigned layout, proposed native visual, background treatment, and speaker-note context. For a picture, record the subject, its role, source or generation brief, intended crop, and text placement.
+6. **Open decisions:** unresolved items that could materially change the deck.
 
 Keep content slides to 35 to 50 words, excluding labels inside tables and diagrams. Count the action title and visible prose in the total. Keep speaker notes and sources out of the on-slide word count, but do not use notes to disguise missing visible evidence. Cite external research on the slide or in a readable source footer; keep detailed source URLs and qualifiers in speaker notes or a source appendix when necessary.
 
@@ -111,7 +112,7 @@ Show the complete blueprint to the user and wait for explicit approval. Incorpor
 
 ## 4. PowerPoint construction
 
-After approval, create `build_deck.py` and `05_deck_draft.pptx` in the project workspace. Build from the approved slide plan. Use `scripts/pptx_helpers.py` for native cards, text, chevrons, badges, tables, and charts. Keep generated source readable and group it by slide or reusable layout function.
+After approval, create `build_deck.py` and `05_deck_draft.pptx` in the project workspace. Build from the approved slide plan and Deck style. Define the chosen fonts, colours and recurring component styles once in the build script and apply them to every slide, including native chart labels and table cells. Use `scripts/pptx_helpers.py` for native cards, text, chevrons, badges, tables, and charts. Keep generated source readable and group it by slide or reusable layout function.
 
 ### Canvas and typography
 
@@ -123,7 +124,7 @@ After approval, create `build_deck.py` and `05_deck_draft.pptx` in the project w
 
 ### Editable elements and density
 
-Build diagrams, KPI cards, timelines, chevrons, tables, and charts as native PowerPoint shapes, tables, and chart objects. Do not flatten a slide, diagram, table, or chart into an image. Plan imagery as part of the story. On the opening or context slide, choose a recognizable object, product view, or scene that helps the buyer understand the work. For a slide about invoice exceptions, show the paperwork beside a native graphic that explains how cases are handled. On evidence-heavy slides, reserve a quiet field for the chart and its labels. Carry one color from the photograph into the surrounding deck.
+Build diagrams, KPI cards, timelines, chevrons, tables, and charts as native PowerPoint shapes, tables, and chart objects. Do not flatten a slide, diagram, table, or chart into an image. Plan imagery as part of the story. On the opening or context slide, choose a recognizable object, product view, or scene that helps the buyer understand the work. For a slide about invoice exceptions, show the paperwork beside a native graphic that explains how cases are handled. On evidence-heavy slides, reserve a quiet field for the chart and its labels. Use imagery that complements the approved deck palette.
 
 Use approved customer photography, assets licensed for the intended distribution, or an original illustrative image when the host supports generation. Record the asset origin and any credit in the slide notes. For a customer site, named person, or product screenshot presented as evidence, use verified material. When an image cannot be sourced, choose a native diagram and record the substitution in the blueprint. Place each photo as a separate embedded picture. Keep slide copy, labels, and data editable. Avoid SmartArt, 3D effects, custom embedded fonts, and complex effects that do not transfer reliably to Google Slides.
 
@@ -135,7 +136,7 @@ Keep content slides to 35 to 50 words excluding table and diagram labels, and pr
 
 Run `bash scripts/render_qa.sh <draft.pptx> <render-directory>` from the repository root. The script requires LibreOffice (`soffice`) and Poppler (`pdftoppm`). Open and inspect every rendered slide at presentation size; successful PDF conversion alone is not a visual pass.
 
-Review each page for clipping, overflow, collisions, off-canvas objects, font size, contrast, alignment, spacing, readability, word count, whitespace, evidence qualification, and consistency with the approved blueprint. Check the opening and closing slides especially for audience fit and a clear requested action. Check imported decks in PowerPoint and Google Slides when those applications are available; otherwise report that compatibility as unverified.
+Compare the full set of slide thumbnails against the approved Deck style, then inspect individual slides for deviations. Report material deviations as QA defects and recheck affected slides after repair. Review each page for clipping, overflow, collisions, off-canvas objects, font size, contrast, alignment, spacing, readability, word count, whitespace, evidence qualification, and consistency with the approved blueprint. Check the opening and closing slides especially for audience fit and a clear requested action. Check imported decks in PowerPoint and Google Slides when those applications are available; otherwise report that compatibility as unverified.
 
 Write `06_qa_report.json` with this shape:
 

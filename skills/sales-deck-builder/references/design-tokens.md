@@ -1,5 +1,18 @@
 # Design Tokens and Compatibility
 
+## Visual style in the blueprint
+
+Record one **Deck style** section in the blueprint. Start from the user’s selected brand or template. If it specifies an unsupported font, name the closest permitted substitute. When no brand is supplied, use Arial and the neutral palette below. Choose a direction appropriate to the audience and apply it through the appendix.
+
+| Decision | Record once and reuse |
+| --- | --- |
+| Typography | Family, point size and weight for titles, body, KPIs, chart labels and sources. |
+| Colour | Exact hex values for backgrounds, text, accents and status. Assign recurring data series by name so their colours remain stable when category order changes. Use labels or symbols alongside colour. |
+| Layout and components | Title and footer anchors, grid, spacing, table headers, borders and icon treatment. Vary the composition with the content. Keep repeated elements aligned. |
+| Images and backgrounds | Photo or illustration treatment, crops and permitted background variants. Define any cover or section-divider variation here. Keep evidence screenshots and logos faithful to their sources. |
+
+For example, an unbranded executive deck could use Arial Bold 26 pt for titles, Arial 16 pt for body, 12 pt for sources, a white canvas and blue for the proposed option. When that option reappears in a pricing table or appendix chart, use the same blue and label. A chart type or topic change alone is no reason to change the visual style.
+
 ## Canvas and safe area
 - Widescreen 16:9: 13.333 x 7.5 in.
 - Outer margins: minimum 0.5 in; preferred content bounds x=0.65..12.68 and y=0.55..6.95.
@@ -28,7 +41,7 @@ Use brand colors only when supplied or reliably sourced. Keep text contrast at l
 
 ## Pictures and backgrounds
 
-Choose a subject the audience would recognize in its own work. A detail such as a creased ledger, a loading bay, or a physical instrument can establish context without a stock meeting photo. For a split composition, crop the photo to fill its panel while preserving proportions. Keep the focal point in frame and use the color of the material or environment to choose a background and accent.
+Choose a subject the audience would recognize in its own work. A detail such as a creased ledger, a loading bay, or a physical instrument can establish context without a stock meeting photo. For a split composition, crop the photo to fill its panel while preserving proportions. Keep the focal point in frame and choose photographs whose colours complement the approved background and accent.
 
 For a photographic cover, look for quiet negative space beside the subject. If the image has mixed light and dark detail behind the title, place the title on a solid field or move it outside the photo. For tables and dense charts, use a plain background. Embed the picture at sufficient resolution for its displayed size and describe its purpose in the alt text.
 

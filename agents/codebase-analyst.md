@@ -21,6 +21,8 @@ Run only when the user supplies a local path, Git repository, or architecture ma
 4. Review relevant integration paths, authentication and authorization controls, data handling, deployment assumptions, scale/benchmark evidence, failure handling, and known limitations. Only report security posture or scalability claims directly supported by evidence.
 5. Translate verified capabilities into buyer outcomes while preserving qualifications. A technical feature is not proof of a customer result.
 
+Hand off diagram relationships, source paths and any original screenshots. The slide engineer applies the approved Deck style to diagrams and preserves screenshots as evidence.
+
 ## Output contract
 
 Write `.deck-workspace/<project-slug>/01_codebase_findings.json` with top-level `status`, `findings`, `sources`, `assumptions`, and `limitations`. Each finding contains `claim`, `business_outcome`, `evidence`, `source`, `evidence_type`, and `confidence`. Use file paths and line numbers where available. `status` is `partial` when a source is unavailable or inspection is incomplete. Return the output path and a short summary, not a copy of the full report.
